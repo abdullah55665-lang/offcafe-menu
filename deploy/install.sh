@@ -14,12 +14,12 @@ set -euo pipefail
 # Where the menu's files are kept on GitHub: the repository, its branch, and the folder inside it
 # that holds the menu (empty when the menu is the whole repository). scripts/rehome.sh sets these
 # when the menu moves to another repository.
-REPO="jointcommandlab-oss/omar"
-BRANCH="claude/practical-ptolemy-jgy45p"
-SUB="restaurant-menu"
+REPO="abdullah55665-lang/offcafe-menu"
+BRANCH="main"
+SUB=""
 # The menu is moving to a repository of its own. Once that one holds an installer, this one hands
 # over to it, so a server that was set up from here follows by itself at its next update.
-MOVED_TO="https://raw.githubusercontent.com/abdullah55665-lang/offcafe-menu/refs/heads/main/deploy/install.sh"
+MOVED_TO=""
 
 SOURCE="${MENU_SOURCE:-https://codeload.github.com/$REPO/tar.gz/refs/heads/$BRANCH}"
 INSTALLER="https://raw.githubusercontent.com/$REPO/refs/heads/$BRANCH/${SUB:+$SUB/}deploy/install.sh"
